@@ -55,7 +55,7 @@ typedef std::vector<c_vector> c_matrix;
 
 * Defines the $\sigma$ matrices.
 * Implements the periodic boundary and anti-periodic boundary conditions.
-* Implements the operations $D\phi$, $D^\dagger \phi$, $DD^\dagger \phi$ and $\psi^\dagger \frac{\partial D}{\partial \omega_\mu (z)}\chi$, for arbitrary fields. This operations don't assemble the Dirac matrix.
+* Implements the operations $D\phi$, $D^\dagger \phi$, $DD^\dagger \phi$ and $\psi^\dagger \frac{\partial D}{\partial \omega_\mu (z)}\chi$, for arbitrary fields. These operations don't assemble the Dirac matrix.
 
 `conjugate_gradient.h`
 
