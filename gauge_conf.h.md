@@ -1,0 +1,1 @@
+Here we describe more in detail the structure of the class GaugeConf and its member functions, implemented in `gauge_conf.cpp`
