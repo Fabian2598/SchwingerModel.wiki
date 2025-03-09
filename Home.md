@@ -34,7 +34,7 @@ typedef std::vector<c_vector> c_matrix;
 * Defines a complex dot product between complex vectors arranged as psi[no_of_entries]
 
 
-`gauge_conf.h`
+[`gauge_conf.h`](https://github.com/Fabian2598/SchwingerModel/wiki/gauge_conf.h)
 
 **class GaugeConf** 
 * Intializes and stores the gauge configuration.
