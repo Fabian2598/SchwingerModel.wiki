@@ -22,7 +22,7 @@ We briefly  describe the content of the `.h`  files in the `include` directory
 `statistics.h`
 * Has some functions to obtain the mean of a set of measurements and the jackknife error.
 
-`operator_overloads.h`
+[`operator_overloads.h`](https://github.com/Fabian2598/SchwingerModel/wiki/operator_overloads.h)
 * Overloads the operators *,+,- for matrix-vector multiplication, scalar-matrix multiplication, matrix addition and substraction, vector addition and substraction and scalar-vector multiplication. 
 * Defines the alias
 ```
